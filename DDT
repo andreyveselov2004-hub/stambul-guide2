@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путеводитель по Стамбулу: Концерт ДДТ 2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fdfaf6;
+            color: #3f3c3a;
+        }
+        .nav-link {
+            transition: color 0.3s, border-color 0.3s;
+        }
+        .nav-link.active {
+            color: #0d9488;
+            border-bottom-color: #0d9488;
+        }
+        .nav-link:not(.active):hover {
+            color: #14b8a6;
+        }
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #f0e9e4;
+            transition: box-shadow 0.3s, transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.07);
+        }
+        .table-auto th, .table-auto td {
+            padding: 0.75rem;
+            border-bottom: 1px solid #f0e9e4;
+        }
+        .table-auto th {
+            background-color: #f8f5f2;
+        }
+        .image-placeholder {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 0.5rem 0.5rem 0 0;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div id="app" class="container mx-auto p-4 md:p-8 max-w-7xl">
+        <header class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-bold text-teal-800">🇹🇷 Путеводитель по Стамбулу</h1>
+            <p class="text-lg text-gray-600 mt-2">Ваш гид на концерт ДДТ — Ноябрь 2025</p>
+        </header>
+
+        <nav class="mb-8 border-b-2 border-gray-200">
+            <ul class="flex flex-wrap justify-center -mb-px text-sm font-medium text-center">
+                <li class="mr-2">
+                    <button class="nav-link inline-block p-4 border-b-2 border-transparent rounded-t-lg" data-tab="concert">Концерт и Отели</button>
+                </li>
+                <li class="mr-2">
+                    <button class="nav-link inline-block p-4 border-b-2 border-transparent rounded-t-lg" data-tab="transport">Транспорт</button>
+                </li>
+                 <li class="mr-2">
+                    <button class="nav-link inline-block p-4 border-b-2 border-transparent rounded-t-lg" data-tab="apps">Приложения</button>
+                </li>
+                <li class="mr-2">
+                    <button class="nav-link inline-block p-4 border-b-2 border-transparent rounded-t-lg" data-tab="sights">Достопримечательности</button>
+                </li>
+                <li class="mr-2">
+                    <button class="nav-link inline-block p-4 border-b-2 border-transparent rounded-t-lg" data-tab="food">Еда и Рестораны</button>
+                </li>
+                 <li class="mr-2">
+                    <button class="nav-link inline-block p-4 border-b-2 border-transparent rounded-t-lg" data-tab="shopping">Шопинг</button>
+                </li>
+                <li class="mr-2">
+                    <button class="nav-link inline-block p-4 border-b-2 border-transparent rounded-t-lg" data-tab="hacks">Лайфхаки</button>
+                </li>
+                 <li>
+                    <button class="nav-link inline-block p-4 border-b-2 border-transparent rounded-t-lg" data-tab="tips">Общая информация</button>
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <section id="concert" class="tab-content">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2 text-teal-700">Главное событие: Концерт ДДТ</h2>
+                    <p class="max-w-3xl mx-auto text-gray-600">
+                        В этом разделе вы найдете всю ключевую информацию о месте проведения концерта и рекомендации по отелям, расположенным поблизости, чтобы ваше пребывание было максимально комфортным.
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 items-start">
+                    <div class="card p-6 rounded-xl shadow-md">
+                        <h3 class="text-2xl font-bold mb-4">📍 JJ Arena (Watergarden AVM)</h3>
+                        <p class="mb-2"><span class="font-semibold">Дата:</span> 29 ноября 2025</p>
+                        <p class="mb-4"><span class="font-semibold">Адрес:</span> Atatürk, Çavuşbaşı Cd. No:31/A, 34758 Ataşehir/İstanbul, Turkey</p>
+                        <p class="text-gray-500 mb-4">Крупный торгово-развлекательный центр в современном районе Аташехир на азиатской стороне Стамбула.</p>
+                        <div class="mb-4 text-sm text-gray-500">
+                            <span class="font-semibold">Координаты:</span> 40.993805, 29.117188
+                            (<a href="https://www.google.com/maps/search/?api=1&query=40.993805,29.117188" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Открыть на карте</a>)
+                        </div>
+                        
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10129.226737559069!2d29.10580978521497!3d40.993804651767256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cac7cd63386cb1%3A0x882792deb47fadf5!2sJJ%20Arena!5e0!3m2!1sru!2sfr!4v1759054424101!5m2!1sru!2sfr" 
+                            width="100%" height="300" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Карта расположения JJ Arena" class="mt-4 shadow-inner">
+                        </iframe>
+                    </div>
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-bold text-center">🏨 Рекомендуемые отели</h3>
+                        
+                        <div class="card p-6 rounded-xl shadow-sm">
+                            <h4 class="font-bold text-lg">Dedeman Bostanci Istanbul</h4>
+                            <p class="text-gray-600">5 мин на такси (около 150-200 TRY), 25 мин пешком.</p>
+                            <p class="font-semibold text-teal-600 mt-2">2500 – 4000 TRY / ночь</p>
+                            <p class="text-xs text-gray-400 mt-1">
+                                <span class="font-semibold">Координаты:</span> 40.985923, 29.117189
+                                (<a href="https://www.google.com/maps/search/?api=1&query=40.985923,29.117189" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Открыть на карте</a>)
+                            </p>
+                        </div>
+                        
+                        <div class="card p-6 rounded-xl shadow-sm">
+                            <h4 class="font-bold text-lg">Radisson Blu Hotel, Istanbul Asia</h4>
+                            <p class="text-gray-600">7 мин на такси (около 180-250 TRY).</p>
+                            <p class="font-semibold text-teal-600 mt-2">3000 – 5500 TRY / ночь</p>
+                            <p class="text-xs text-gray-400 mt-1">
+                                <span class="font-semibold">Координаты:</span> 40.980649, 29.106421
+                                (<a href="https://www.google.com/maps/search/?api=1&query=40.980649,29.106421" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Открыть на карте</a>)
+                            </p>
+                        </div>
+                        
+                        <div class="card p-6 rounded-xl shadow-sm">
+                            <h4 class="font-bold text-lg">The Green Park Hotel Bostanci</h4>
+                            <p class="text-gray-600">10 мин на такси (около 200-300 TRY).</p>
+                            <p class="font-semibold text-teal-600 mt-2">2000 – 3500 TRY / ночь</p>
+                            <p class="text-xs text-gray-400 mt-1">
+                                <span class="font-semibold">Координаты:</span> 40.963471, 29.088002
+                                (<a href="https://www.google.com/maps/search/?api=1&query=40.963471,29.088002" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Открыть на карте</a>)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="transport" class="tab-content hidden">
+                 <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2 text-teal-700">Как добраться из аэропорта и общие цены</h2>
+                    <p class="max-w-3xl mx-auto text-gray-600">
+                        Стамбул обслуживают два аэропорта. Здесь вы найдете оптимальные маршруты до района Аташехир, где пройдет концерт. Используйте интерактивные графики для сравнения вариантов по цене и времени.
+                    </p>
+                </div>
+                
+                <div class="card p-6 rounded-xl shadow-md mb-10 border-teal-500 border-l-4">
+                    <h3 class="text-2xl font-bold mb-4 text-teal-800">🚇 Как пользоваться общественным транспортом в Стамбуле</h3>
+                    <div class="space-y-4 text-gray-700">
+                        <p>
+                            <strong>1. IstanbulKart (Истанбулкарт) — Ваш ключ.</strong>
+                            Это единственное средство оплаты проезда в метро, трамваях, автобусах, паромах и на Marmaray.
+                            <br>
+                            <span class="font-semibold text-teal-600">Где купить:</span> В автоматах <strong>Biletmatik</strong> на всех крупных станциях (в аэропортах, на паромных причалах). Стоимость карты ~70-100 TRY.
+                            <br>
+                            <span class="font-semibold text-teal-600">Пополнение:</span> В тех же автоматах. Автоматы принимают наличные (купюры).
+                        </p>
+                        <p>
+                            <strong>2. Система пересадок (Aktarma).</strong>
+                            При использовании IstanbulKart в течение 2 часов после первой поездки вы получаете скидку на каждую следующую пересадку. Это делает сложный маршрут очень выгодным.
+                        </p>
+                        <p>
+                            <strong>3. Основные виды транспорта:</strong>
+                            <ul class="list-disc list-inside ml-4 mt-2 space-y-1">
+                                <li><strong>Метро (M)</strong>: Быстрый и современный способ передвижения.</li>
+                                <li><strong>Трамвай (T)</strong>: Линия T1 — идеальна для осмотра исторических достопримечательностей.</li>
+                                <li><strong>Marmaray</strong>: Подземный туннель, соединяющий Европу и Азию под Босфором.</li>
+                                <li><strong>Паромы (Vapur)</strong>: Самый приятный и живописный транспорт.</li>
+                                <li><strong>Автобусы (Otobüs)</strong>: Покрывают весь город.</li>
+                            </ul>
+                        </p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- РАЗДЕЛ: ПРИЛОЖЕНИЯ -->
+            <section id="apps" class="tab-content hidden">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2 text-teal-700">📱 Важные Мобильные Приложения</h2>
+                    <p class="max-w-3xl mx-auto text-gray-600">
+                        Эти приложения незаменимы для туриста в Стамбуле. Они помогут вам передвигаться по городу, оплачивать проезд и заказывать доставку.
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="font-bold text-lg mb-2">İstanbul Kart Mobil</h4>
+                        <p class="text-sm text-gray-600 mb-3">Официальное приложение для управления вашей транспортной картой Istanbulkart.</p>
+                        <strong class="text-sm">Как пользоваться:</strong>
+                        <ul class="list-disc list-inside text-sm mt-2 text-gray-500">
+                            <li>Зарегистрируйте физическую карту.</li>
+                            <li>Проверяйте баланс в реальном времени.</li>
+                            <li>Пополняйте с банковской карты.</li>
+                        </ul>
+                    </div>
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="font-bold text-lg mb-2">Moovit или Trafi</h4>
+                        <p class="text-sm text-gray-600 mb-3">Планирование маршрутов на общественном транспорте, показывает расписание и пересадки.</p>
+                        <strong class="text-sm">Как пользоваться:</strong>
+                         <ul class="list-disc list-inside text-sm mt-2 text-gray-500">
+                            <li>Введите начальную и конечную точку.</li>
+                            <li>Приложение предложит лучшие маршруты.</li>
+                        </ul>
+                    </div>
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="font-bold text-lg mb-2">BiTaksi (или Uber)</h4>
+                        <p class="text-sm text-gray-600 mb-3">Вызов официального городского такси. BiTaksi — самый популярный местный сервис.</p>
+                         <strong class="text-sm">Как пользоваться:</strong>
+                         <ul class="list-disc list-inside text-sm mt-2 text-gray-500">
+                            <li>Укажите место посадки и высадки.</li>
+                            <li>Приложение покажет расчетную стоимость.</li>
+                        </ul>
+                    </div>
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="font-bold text-lg mb-2">Getir</h4>
+                        <p class="text-sm text-gray-600 mb-3">Сервис быстрой доставки продуктов, воды, закусок и многого другого прямо до вашей двери.</p>
+                         <strong class="text-sm">Как пользоваться:</strong>
+                         <ul class="list-disc list-inside text-sm mt-2 text-gray-500">
+                            <li>Введите свой адрес и выберите товары.</li>
+                            <li>Доставка обычно занимает 10-20 минут.</li>
+                        </ul>
+                    </div>
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="font-bold text-lg mb-2">Google Maps / Yandex Maps</h4>
+                        <p class="text-sm text-gray-600 mb-3">Навигация, поиск мест и отзывы. Yandex Maps лучше отслеживает пробки.</p>
+                        <strong class="text-sm">Как пользоваться:</strong>
+                         <ul class="list-disc list-inside text-sm mt-2 text-gray-500">
+                           <li>Скачайте оффлайн-карту Стамбула, чтобы не зависеть от интернета.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="sights" class="tab-content hidden">
+                 <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2 text-teal-700">Знакомство со Стамбулом и цены на музеи (19+ мест)</h2>
+                     <p class="max-w-3xl mx-auto text-gray-600">
+                        Обязательно выделите время на изучение исторического сердца города — района Султанахмет и современных кварталов Бейоглу и Кадыкей. Здесь собраны главные достопримечательности, от древних мечетей до панорамных башен.
+                    </p>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    
+                    <!-- 1. Айя-София -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Айя-София" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Айя-София (Hagia Sophia)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Величественный памятник византийской архитектуры, действующая мечеть.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                             <p class="text-xs text-gray-400 mt-1">41.008583, 28.980111 (<a href="https://www.google.com/maps/search/?api=1&query=41.008583,28.980111" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 2. Голубая Мечеть -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Голубая Мечеть" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Голубая Мечеть (Sultanahmet Mosque)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Шедевр османского зодчества, украшенный изникской плиткой.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                            <p class="text-xs text-gray-400 mt-1">41.005327, 28.976867 (<a href="https://www.google.com/maps/search/?api=1&query=41.005327,28.976867" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 3. Дворец Топкапы -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Дворец Топкапы" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Дворец Топкапы (Topkapi Palace)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Бывшая резиденция османских султанов с гаремом и сокровищами.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: 650-800 TRY</p>
+                            <p class="text-xs text-gray-400 mt-1">41.011850, 28.983415 (<a href="https://www.google.com/maps/search/?api=1&query=41.011850,28.983415" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 4. Цистерна Базилика -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Цистерна Базилика" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Цистерна Базилика (Basilica Cistern)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Подземное водохранилище с сотнями античных колонн и головами Медузы.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: 450 TRY</p>
+                            <p class="text-xs text-gray-400 mt-1">41.008316, 28.977933 (<a href="https://www.google.com/maps/search/?api=1&query=41.008316,28.977933" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 5. Площадь Ипподром -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Площадь Ипподром" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Площадь Ипподром (Hippodrome)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Древний центр спорта и политики Византии. Сейчас — красивый парк.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                            <p class="text-xs text-gray-400 mt-1">41.006389, 28.975000 (<a href="https://www.google.com/maps/search/?api=1&query=41.006389,28.975000" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 6. Дворец Долмабахче -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Дворец Долмабахче" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Дворец Долмабахче (Dolmabahçe Palace)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Роскошная резиденция на Босфоре, сочетающая османский и европейский стили.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: 650 TRY</p>
+                            <p class="text-xs text-gray-400 mt-1">41.039600, 29.006900 (<a href="https://www.google.com/maps/search/?api=1&query=41.039600,29.006900" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 7. Галатская Башня -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Галатская Башня" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Галатская Башня (Galata Tower)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Историческая башня Генуэзцев, откуда открывается лучший панорамный вид на город.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: 650 TRY</p>
+                            <p class="text-xs text-gray-400 mt-1">41.025686, 28.974868 (<a href="https://www.google.com/maps/search/?api=1&query=41.025686,28.974868" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 8. Улица Истикляль -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Улица Истикляль" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Улица Истикляль (Istiklal Street)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Главная пешеходная артерия в районе Бейоглу с магазинами, кафе и историческим трамваем.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                            <p class="text-xs text-gray-400 mt-1">41.035000, 28.978000 (<a href="https://www.google.com/maps/search/?api=1&query=41.035000,28.978000" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 9. Мечеть Сулеймание -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Мечеть Сулеймание" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Мечеть Сулеймание (Süleymaniye Mosque)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Вторая по величине мечеть в городе, шедевр Мимара Синана, с потрясающим видом на Золотой Рог.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                            <p class="text-xs text-gray-400 mt-1">41.015000, 28.966667 (<a href="https://www.google.com/maps/search/?api=1&query=41.015000,28.966667" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 10. Девичья Башня -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Девичья Башня" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Девичья Башня (Maiden's Tower)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Живописная башня на маленьком островке в Босфоре, символ азиатской стороны.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: 350 TRY</p>
+                            <p class="text-xs text-gray-400 mt-1">41.020833, 29.006389 (<a href="https://www.google.com/maps/search/?api=1&query=41.020833,29.006389" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 11. Крепость Румелихисар -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Крепость Румелихисар" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Крепость Румелихисар (Rumeli Hisari)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Средневековая крепость, построенная для завоевания Константинополя.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: 300 TRY</p>
+                            <p class="text-xs text-gray-400 mt-1">41.085833, 29.053889 (<a href="https://www.google.com/maps/search/?api=1&query=41.085833,29.053889" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 12. Гранд-Базар -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Гранд-Базар" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Гранд-Базар (Kapalıçarşı)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Один из крупнейших и старейших крытых рынков мира. Идеально для ювелирных изделий и сувениров.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                            <p class="text-xs text-gray-400 mt-1">41.010000, 28.966667 (<a href="https://www.google.com/maps/search/?api=1&query=41.010000,28.966667" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 13. Египетский Базар -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Египетский Базар" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Египетский Базар (Spice Bazaar)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Центр торговли специями, сладостями, чаем и турецким кофе.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                            <p class="text-xs text-gray-400 mt-1">41.016389, 28.970278 (<a href="https://www.google.com/maps/search/?api=1&query=41.016389,28.970278" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 14. Площадь Таксим -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Площадь Таксим" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Площадь Таксим (Taksim Square)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Сердце современного Стамбула и культурный центр.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                            <p class="text-xs text-gray-400 mt-1">41.037000, 28.985000 (<a href="https://www.google.com/maps/search/?api=1&query=41.037000,28.985000" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 15. Кадыкей (Азиатская сторона) -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Район Кадыкей" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Кадыкей (Kadikoy)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Оживленный азиатский район с рынками, рыбными ресторанами и молодежными барами.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                            <p class="text-xs text-gray-400 mt-1">40.992639, 29.027000 (<a href="https://www.google.com/maps/search/?api=1&query=40.992639,29.027000" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 16. Набережная Мода -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Набережная Мода" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Набережная Мода (Moda Promenade)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Уютный, спокойный район в Кадыкее, идеален для прогулок вдоль Мраморного моря.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: Бесплатно</p>
+                            <p class="text-xs text-gray-400 mt-1">40.985000, 29.027000 (<a href="https://www.google.com/maps/search/?api=1&query=40.985000,29.027000" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 17. Музей Пера -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Музей Пера" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Музей Пера (Pera Museum)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Частный музей, известный коллекцией ориенталистской живописи.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: 150 TRY</p>
+                            <p class="text-xs text-gray-400 mt-1">41.032600, 28.973900 (<a href="https://www.google.com/maps/search/?api=1&query=41.032600,28.973900" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 18. Церковь Хора (Карие) -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Церковь Хора" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Церковь Хора (Kariye Museum)</h4>
+                            <p class="text-sm text-gray-500 mt-1">Известна невероятно красивыми византийскими мозаиками и фресками.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Вход: 250 TRY</p>
+                            <p class="text-xs text-gray-400 mt-1">41.025278, 28.938889 (<a href="https://www.google.com/maps/search/?api=1&query=41.025278,28.938889" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+
+                    <!-- 19. Босфорский круиз -->
+                    <div class="card rounded-xl overflow-hidden shadow-md">
+                        <img src="" alt="Босфорский Круиз" class="image-placeholder" loading="lazy"/>
+                        <div class="p-4 pt-0">
+                            <h4 class="font-bold text-lg">Босфорский круиз</h4>
+                            <p class="text-sm text-gray-500 mt-1">Прогулка на пароме между Европой и Азией. Лучший способ увидеть город.</p>
+                            <p class="font-semibold text-sm text-teal-600 mt-2">Цена: 100-300 TRY</p>
+                            <p class="text-xs text-gray-400 mt-1">Отправление из Эминёню (<a href="https://www.google.com/maps/search/?api=1&query=Eminönü+iskele" target="_blank" class="text-teal-600 hover:text-teal-800 underline">Карта</a>)</p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </section>
+            
+            <section id="food" class="tab-content hidden">
+                 <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2 text-teal-700">🍽️ Гастрономический гид по Стамбулу</h2>
+                    <p class="max-w-3xl mx-auto text-gray-600">
+                        Стамбул — это кулинарный рай. Откройте для себя лучшие места — от бюджетной уличной еды до изысканных ресторанов.
+                    </p>
+                </div>
+                 <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+                    <div class="card p-6 rounded-xl shadow-md">
+                        <h4 class="font-bold text-xl mb-2">Уличная еда (Street Food)</h4>
+                        <p class="text-gray-600 mb-3">
+                            Попробуйте: <strong>Simit</strong> (бублик), <strong>Balık Ekmek</strong> (рыба в хлебе) и <strong>Midye Dolma</strong> (мидии).
+                        </p>
+                        <p class="font-semibold text-teal-600">Цена: 50 – 150 TRY / порция</p>
+                    </div>
+                    <div class="card p-6 rounded-xl shadow-md">
+                        <h4 class="font-bold text-xl mb-2">Локанта (Lokanta) и Кебаб</h4>
+                        <p class="text-gray-600 mb-3">
+                            Традиционные столовые, где можно найти настоящую домашнюю турецкую кухню.
+                        </p>
+                        <p class="font-semibold text-teal-600">Цена: 200 – 400 TRY / блюдо</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- РАЗДЕЛ: ШОПИНГ -->
+            <section id="shopping" class="tab-content hidden">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2 text-teal-700">🛍️ Шопинг в Стамбуле</h2>
+                    <p class="max-w-3xl mx-auto text-gray-600">
+                        Стамбул предлагает шопинг на любой вкус и бюджет. Вот где можно найти самые популярные бренды.
+                    </p>
+                </div>
+                
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Роскошные и Премиальные Бренды</h3>
+                        <div class="card rounded-xl overflow-hidden">
+                             <table class="w-full text-left table-auto">
+                                <thead>
+                                    <tr>
+                                        <th class="font-semibold">Местоположение</th>
+                                        <th class="font-semibold">Описание</th>
+                                        <th class="font-semibold">Примеры Брендов</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>İstinye Park</strong></td>
+                                        <td>Роскошный ТЦ с открытой "Улицей моды".</td>
+                                        <td>Chanel, Hermès, Louis Vuitton, Dior.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Zorlu Center</strong></td>
+                                        <td>Современный комплекс с бутиками и Apple Store.</td>
+                                        <td>Saint Laurent, Fendi, Tiffany & Co.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Район Nişantaşı</strong></td>
+                                        <td>Элегантный квартал с бутиками на улицах.</td>
+                                        <td>Gucci, Prada, Hugo Boss, Max Mara.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                     <div>
+                        <h3 class="text-2xl font-bold mb-4">Популярные Международные и Турецкие Бренды</h3>
+                        <div class="card rounded-xl overflow-hidden">
+                            <table class="w-full text-left table-auto">
+                                <thead>
+                                    <tr>
+                                        <th class="font-semibold">Бренд</th>
+                                        <th class="font-semibold">Тип/Направление</th>
+                                        <th class="font-semibold">Лучшие Локации</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Zara, H&M, Mango</strong></td>
+                                        <td>Мировые масс-маркет бренды.</td>
+                                        <td>Улица İstiklal, ТЦ Cevahir, Akasya.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Mavi</strong></td>
+                                        <td>Известный турецкий джинсовый бренд.</td>
+                                        <td>Улица İstiklal и все крупные ТЦ.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>LC Waikiki, DeFacto</strong></td>
+                                        <td>Турецкие бюджетные бренды одежды.</td>
+                                        <td>Представлены в каждом ТЦ.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Торговые Улицы и Рынки</h3>
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <div class="card p-6 rounded-xl">
+                                <h4 class="font-bold text-lg">Улица Истикляль</h4>
+                                <p class="text-sm text-gray-500 mt-1">Главная торговая улица в районе Бейоглу.</p>
+                            </div>
+                            <div class="card p-6 rounded-xl">
+                                <h4 class="font-bold text-lg">Гранд-Базар</h4>
+                                <p class="text-sm text-gray-500 mt-1">Историческое место для покупки золота, ковров и кожи.</p>
+                            </div>
+                            <div class="card p-6 rounded-xl">
+                                <h4 class="font-bold text-lg">Рынок специй</h4>
+                                <p class="text-sm text-gray-500 mt-1">Идеально для покупки сладостей, специй и кофе.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="hacks" class="tab-content hidden">
+                 <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2 text-teal-700">💰 Лайфхаки для экономии</h2>
+                    <p class="max-w-3xl mx-auto text-gray-600">
+                       Следуйте этим советам, чтобы оптимизировать расходы на транспорт, еду и развлечения.
+                    </p>
+                </div>
+                 <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="font-bold text-xl mb-2">IstanbulKart — Ваш лучший друг</h4>
+                        <p class="text-gray-600">
+                            Основной лайфхак. Единая карта для всех видов транспорта. Каждая поездка стоит в разы дешевле, чем оплата наличными.
+                        </p>
+                    </div>
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="font-bold text-xl mb-2">Уличная еда против ресторанов</h4>
+                        <p class="text-gray-600">
+                           Обедайте в местных кебабных. Это вкусно и очень экономно по сравнению с туристическими ресторанами.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="tips" class="tab-content hidden">
+                 <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2 text-teal-700">Общая информация</h2>
+                     <p class="max-w-3xl mx-auto text-gray-600">
+                       Здесь собраны важные организационные моменты и примерный уровень цен.
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="font-bold text-lg mb-2">💳 Валюта и оплата</h4>
+                        <p class="text-gray-600">Национальная валюта — Турецкая Лира (TRY). Обменивайте деньги в официальных пунктах или используйте карты.</p>
+                    </div>
+                    <div class="card p-6 rounded-xl">
+                        <h4 class="font-bold text-lg mb-2">📱 Связь</h4>
+                        <p class="text-gray-600">Для удобства приобретите местную SIM-карту (Turkcell, Vodafone). Пакет с интернетом ~500-800 TRY.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('.nav-link');
+            const contents = document.querySelectorAll('.tab-content');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(item => item.classList.remove('active'));
+                    tab.classList.add('active');
+
+                    const target = tab.getAttribute('data-tab');
+                    contents.forEach(content => {
+                        if (content.id === target) {
+                            content.classList.remove('hidden');
+                        } else {
+                            content.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+            
+            if(tabs.length > 0) {
+                tabs[0].click();
+            }
+        });
+    </script>
+</body>
+</html>
